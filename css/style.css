@@ -1,0 +1,299 @@
+/* Apply box-sizing to all elements */
+*{
+    box-sizing: border-box; /* Includes padding and border inside element width/height */
+}
+
+/* Base page settings */
+body{
+    margin: 0; /* Remove default margin */
+    font-family: Tahoma, Arial; /* Set font */
+}
+
+/* ===== Cards Section (Home Page) ===== */
+.section{
+    height: 100vh; /* Full viewport height */
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    background: linear-gradient(180deg, #150328, #10021f); /* Gradient background */
+}
+
+/* Container holding all cards */
+.container{
+    background: linear-gradient(180deg, #150328, #10021f);
+    width: 800px;
+    height: 500px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr); /* Two columns */
+    gap:25px; /* Space between cards */
+    border-radius: 20px;
+}
+
+/* HTML card styling */
+.card-html{
+    cursor: pointer; /* Pointer cursor on hover */
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(51, 37, 241, 0.947); /* Glow effect */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; /* Stack content vertically */
+}
+
+/* Hover effect for HTML card */
+.card-html:hover{
+    transform: scale(1.05); /* Slight zoom */
+}
+
+/* CSS card styling */
+.card-css{
+    box-shadow: 0 0 20px rgb(136, 0, 255);
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card-css:hover{
+    transform: scale(1.05);
+}
+
+/* JavaScript card styling */
+.card-js{
+    cursor: pointer;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgb(0, 179, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card-js:hover{
+    transform: scale(1.05);
+}
+
+/* React card styling */
+.card-react{
+    cursor: pointer;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgb(75, 8, 133);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card-react:hover{
+    transform: scale(1.05);
+}
+
+/* Main heading */
+h1{
+    text-align: center;
+    color: #fff;
+    font-size: 30px;
+    font-weight: bold;
+    text-shadow: 
+    0 0 5px #111bd9,
+    0 0 10px #111bd9,
+    0 0 20px #111bd9,
+    0 0 40px #111bd9; /* Glow text effect */
+}
+
+/* Images inside cards */
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%; /* Circular image */
+    filter: drop-shadow(0 0 15px #00e5ff); /* Glow effect */
+}
+
+/* ===== Quiz Section ===== */
+
+/* Quiz page background */
+.quiz-app{
+    background: linear-gradient(180deg, #150328, #10021f);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Quiz container */
+.quiz{
+    background-color: #f5f5f5;
+    padding: 20px;
+    width: 800px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); /* Shadow */
+    border-radius: 30px;
+}
+
+/* Top info bar (category + count) */
+.quiz-info{
+    background-color: #fff;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between; /* Space between items */
+}
+
+/* Question area */
+.quiz-area{
+    background-color: #fff;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.quiz-area h2{
+    margin:0; /* Remove default margin */
+}
+
+/* Answers container */
+.answers-area{
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #fff;
+}
+
+/* Single answer block */
+.answers-area .answer{
+    padding: 15px;
+    margin-top: 10px;
+    background-color: #f5f5f5;
+}
+
+/* Style checked radio button */
+.answers-area .answer input[type="radio"]:checked{
+    color:#111bd9;;
+}
+
+/* Answer label */
+.answers-area .answer label{
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    color:#5a5757;
+    margin-left: 5px;
+}
+
+/* Submit button */
+.submit-button{
+    background-color: #111bd9;
+    color:#fff;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 5px;
+    margin-top: 5px;
+    cursor: pointer;  
+}
+
+/* Hover effect for submit button */
+.submit-button:hover{
+    background-color: #fff;
+    color: #111bd9;
+}
+
+.submit-button:focus{
+    outline: none; /* Remove focus outline */
+}
+
+/* Bullets container (progress indicators) */
+.bullets{
+    background-color: #fff;
+    border: 1px solid #dfdfdf;
+    display: flex;
+    padding: 10px;
+    margin-top: 5px;
+    justify-content: space-between;
+}
+
+/* Bullets wrapper */
+.quiz-app .bullets .spans {
+    display: flex;
+}
+
+/* Each bullet */
+.quiz-app .bullets .spans span {
+    width: 15px;
+    height: 15px;
+    background-color: #ddd;
+    margin-right: 5px;
+    border-radius: 50%;
+}
+
+/* Active bullet (current question) */
+.quiz-app .bullets .spans span.onclick {
+    background-color: #111bd9 !important;
+}
+
+/* Result text */
+.result{
+    margin-top: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Result states */
+.result span.bad{
+    color:red;
+}
+.result span.good{
+    color:green;
+}
+.result span.perfect{
+    color:#111bd9;
+}
+
+/* Radio button accent color */
+input[type="radio"] {
+    accent-color: #111bd9;
+}
+
+/* Highlight selected answer */
+.answers-area .answer:has(input[type="radio"]:checked) label {
+    color: #111bd9;
+    font-weight: bold;
+}
+
+/* Back button */
+.back-button{
+    background-color: #111bd9;
+    color:#fff;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 5px;
+    margin-top: 5px;
+    cursor: pointer;  
+}
+
+.back-button:hover{
+    background-color: #fff;
+    color: #111bd9;
+}
+
+/* Review button */
+.review-btn{
+    background-color: #111bd9;
+    color:#fff;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 5px;
+    margin-top: 5px;
+    cursor: pointer;  
+}
+
+.review-btn:hover{
+    background-color: #fff;
+    color: #111bd9;
+}

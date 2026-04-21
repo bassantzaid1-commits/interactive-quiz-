@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Character encoding -->
+  <meta charset="UTF-8">
+
+  <!-- Responsive design for all devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Page title -->
+  <title>Interactive Quiz</title>
+
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Main quiz application wrapper -->
+  <div class="quiz-app">
+
+    <!-- Quiz container -->
+    <div class="quiz">
+
+      <!-- Top information section (category + questions count) -->
+      <div class="quiz-info">
+
+        <!-- Category name -->
+        <div class="category">
+          Category: <span>Html</span>
+        </div>
+
+        <!-- Questions count (filled dynamically with JS) -->
+        <div class="count">
+          Questions Count: <span></span>
+        </div>
+
+      </div>
+
+      <!-- Area where the question text will be inserted -->
+      <div class="quiz-area">
+      </div>
+
+      <!-- Area where answers will be generated -->
+      <div class="answers-area">
+      </div>
+
+      <!-- Submit button to check answer and go to next question -->
+      <button class="submit-button">Submit</button>
+
+      <!-- Progress + timer section -->
+      <div class="bullets">
+
+        <!-- Progress dots (bullets) -->
+        <div class="spans">
+        </div>
+
+        <!-- Countdown timer -->
+        <div class="countdown">
+        </div>
+
+      </div>
+
+      <!-- Result section (final score will be shown here) -->
+      <div class="result">
+      </div>
+
+      <!-- Back button (shown after finishing quiz) -->
+      <button class="back-button" style="display:none;">
+        Back to Main Menu
+      </button>
+
+      <!-- Review button (for checking answers after quiz ends) -->
+      <button class="review-btn" style="display:none;">
+        Review Answers
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Main JavaScript file -->
+  <script src="main.js"></script>
+
+</body>
+
+</html>

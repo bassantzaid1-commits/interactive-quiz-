@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Character encoding -->
+  <meta charset="UTF-8">
+
+  <!-- Responsive design for all devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Page title -->
+  <title>Interactive Quiz</title>
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Main wrapper for the quiz -->
+  <div class="quiz-app">
+
+    <!-- Quiz container -->
+    <div class="quiz">
+
+      <!-- Top info bar (category + questions count) -->
+      <div class="quiz-info">
+
+        <!-- Category name -->
+        <div class="category">
+          Category: <span>Javascript</span>
+        </div>
+
+        <!-- Questions count (filled dynamically with JS) -->
+        <div class="count">
+          Questions Count: <span></span>
+        </div>
+
+      </div>
+
+      <!-- Question area (JS will insert questions here) -->
+      <div class="quiz-area">
+      </div>
+
+      <!-- Answers area (JS will insert answers here) -->
+      <div class="answers-area">
+      </div>
+
+      <!-- Submit button -->
+      <button class="submit-button">Submit</button>
+
+      <!-- Bullets + countdown container -->
+      <div class="bullets">
+
+        <!-- Progress bullets (created dynamically) -->
+        <div class="spans">
+        </div>
+
+        <!-- Countdown timer (added by JS) -->
+        <div class="countdown">
+        </div>
+
+      </div>
+
+      <!-- Result message (score will appear here) -->
+      <div class="result">
+      </div>
+
+      <!-- Back button (hidden until quiz ends) -->
+      <button class="back-button" style="display:none;">
+        Back to Home
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Main JavaScript file (handles quiz logic) -->
+  <script src="main.js"></script>
+
+</body>
+
+</html>
